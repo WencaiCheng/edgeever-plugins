@@ -1,0 +1,41 @@
+{
+  "id": "io.edgeever.rich-format",
+  "name": "Rich Text Format",
+  "description": "Add font color and text highlight color to EdgeEver Notes with an extensible formatting engine.",
+  "locales": {
+    "zh-CN": {
+      "name": "富文本样式增强（字体颜色与高亮）",
+      "description": "为 EdgeEver 笔记增加字体颜色、文本突出显示（高亮）颜色及可扩展的行内样式能力，支持亮/暗模式自适应与自定义色板。"
+    },
+    "en-US": {
+      "name": "Rich Text Format (Color & Highlight)",
+      "description": "Add font color, text highlight color, and extensible inline formatting to EdgeEver Notes with light/dark adaptation and custom palettes."
+    }
+  },
+  "author": "WencaiCheng",
+  "category": "Editor",
+  "repositoryUrl": "https://github.com/WencaiCheng/edgeever-rich-format",
+  "licenseSpdx": "MIT",
+  "sourceRevision": "e39cd4de20ffd518a7191aef5a04f9e0bcae3444",
+  "releaseTag": "v1.1.1",
+  "apiVersion": "2",
+  "verification": {
+    "version": "1.1.1",
+    "checksums": {
+      "manifestJson": "3fadf75f5b8af0b1baf653ef1f3a2ea86253177f7f916be5abb9ba098e63f11b",
+      "mainJs": "e9db93c74b54153705fd6f2ddd3cf12c9ea899f27e5263311d30acfe6a80eaca",
+      "stylesCss": "a5e460a65de772ea045e74e7343a55f8f7eabb23746decc5d28ebc6ca4f81896"
+    }
+  },
+  "admitted": {
+    "permissions": [
+      "editor:read",
+      "editor:write",
+      "ui:commands",
+      "ui:notices",
+      "ui:panels",
+      "storage"
+    ],
+    "networkHosts": []
+  }
+}
